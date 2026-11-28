@@ -1,0 +1,151 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/yashveer",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/yash",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/yashveer-singh",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/yashveersingh",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/yashveersinghrajpoot",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/about-me",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveer",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveer-singh",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveersingh",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveer-singh-rajpoot",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveersinghrajpoot",
+      "destination": "/yashveer-singh-rajpoot",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveer-labs",
+      "destination": "/yashveer-labs",
+      "permanent": true
+    },
+    {
+      "source": "/about-yashveerlabs",
+      "destination": "/yashveer-labs",
+      "permanent": true
+    },
+    {
+      "source": "/yashveerlabs",
+      "destination": "/yashveer-labs",
+      "permanent": true
+    },
+    {
+      "source": "/about-rajpoot-industries",
+      "destination": "/rajpoot-industries",
+      "permanent": true
+    },
+    {
+      "source": "/about-rajpootindustries",
+      "destination": "/rajpoot-industries",
+      "permanent": true
+    },
+    {
+      "source": "/rajpootindustries",
+      "destination": "/rajpoot-industries",
+      "permanent": true
+    },
+    {
+      "source": "/ai",
+      "destination": "/artificial-intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/client-work",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/company",
+      "destination": "/companies",
+      "permanent": true
+    },
+    {
+      "source": "/robots",
+      "destination": "/robotics",
+      "permanent": true
+    },
+    {
+      "source": "/yashveer-labs/products",
+      "destination": "/products",
+      "permanent": true
+    },
+    {
+      "source": "/yashveer-labs/services",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/yashveer-labs/work",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/company/yashveer-labs",
+      "destination": "/yashveer-labs",
+      "permanent": true
+    },
+    {
+      "source": "/notes/post-name",
+      "destination": "/notes",
+      "permanent": true
+    },
+    {
+      "source": "/projects/dwarka-bricks",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/projects/expert-tutorials",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/projects/vyrform",
+      "destination": "/projects",
+      "permanent": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /img/
+Allow: /docs/
+
+User-agent: Googlebot
+Allow: /
+Allow: /img/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /img/
+
+Sitemap: https://yashveersinghrajpoot.com/sitemap.xml
