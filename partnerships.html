@@ -9,8 +9,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Yashveer Singh Rajpoot" />
   <link rel="canonical" href="https://yashveersinghrajpoot.com/partnerships">
-  <link rel="icon" type="image/png" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png"><!-- Open Graph -->
+  <link rel="icon" type="image/png" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png"><!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Yashveer Singh Rajpoot" />
   <meta property="og:title" content="Partnerships | Yashveer Singh Rajpoot" />
@@ -48,9 +48,9 @@
 </script>
 
   <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="font" href="fonts/montserrat.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/cormorant-normal.woff2" type="font/woff2" crossorigin>
+  <style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/montserrat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/cormorant-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 600;font-display:swap;src:url('fonts/cormorant-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <style>
 
@@ -452,8 +452,8 @@
   }
 
     :root {
-      --font-montserrat: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+      --font-montserrat: 'Montserrat', 'Montserrat Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-cormorant: 'Cormorant Garamond', 'Cormorant Garamond Fallback', Georgia, serif;
       --font-sans: var(--font-montserrat);
       --font-serif: var(--font-cormorant);
       font-family: var(--font-montserrat);
@@ -1425,7 +1425,7 @@
     <header class="section room-hero">
       <div class="container">
         <div class="room-hero__grid">
-          <div class="reveal">
+          <div class="reveal is-in">
             <p class="eyebrow">Field Directive · Partnerships</p>
             <h1 class="display">
               Partnerships - Yashveer Singh Rajpoot
@@ -1438,10 +1438,10 @@
               <a href="contact.html" class="btn btn--ghost">Connect &rarr;</a>
             </div>
           </div>
-          <div class="reveal room-hero__media" style="--reveal-delay:140ms">
+          <div class="reveal room-hero__media is-in" style="--reveal-delay:140ms">
             <div class="frame frame--portrait" role="img" aria-label="Yashveer Singh Rajpoot Portrait">
               <div class="frame__ph" style="background:#141210;display:flex;align-items:center;justify-content:center;overflow:hidden;">
-                <img src="portrait_yashveer.jpg" alt="Yashveer Singh Rajpoot" style="width:100%;height:100%;object-fit:cover;filter:grayscale(0.15) contrast(1.08);" width="1024" height="1024" decoding="async" loading="lazy">
+                <img src="portrait_yashveer.jpg" alt="Yashveer Singh Rajpoot" style="width:100%;height:100%;object-fit:cover;filter:grayscale(0.15) contrast(1.08);" width="1024" height="1024" decoding="async" loading="eager" fetchpriority="high">
               </div>
             </div>
           </div>
@@ -1613,8 +1613,8 @@
         String(Math.max(w / (m ? 853 : 1672), h / (m ? 1844 : 941)))
       );
     }
-    u();
-    window.addEventListener("resize", u);
+    requestAnimationFrame(u);
+    window.addEventListener("resize", u, { passive: true });
   })();
 
   // 2. IntersectionObserver for Reveal scroll animations
@@ -1933,18 +1933,28 @@
     startLoop();
   }
 
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(start);
-    setTimeout(start, 300);
+  var bootStorm = function() {
+    if (started) return;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    else start();
+  };
+  if (typeof IntersectionObserver !== "undefined") {
+    var sbStormObs = new IntersectionObserver(function(entries){
+      if (entries[0] && entries[0].isIntersecting) {
+        sbStormObs.disconnect();
+        bootStorm();
+      }
+    }, { rootMargin: "450px" });
+    sbStormObs.observe(host);
   } else {
-    start();
+    setTimeout(bootStorm, 1200);
   }
 
   var resizeRaf = 0;
   var lastW = 0, lastH = 0;
 
   function onResize() {
-    if (resizeRaf) return;
+    if (!started || resizeRaf) return;
     resizeRaf = requestAnimationFrame(function () {
       resizeRaf = 0;
       var curW = host.clientWidth;

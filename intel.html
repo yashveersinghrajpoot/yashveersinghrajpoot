@@ -9,10 +9,11 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Yashveer Singh Rajpoot" />
   <link rel="canonical" href="https://yashveersinghrajpoot.com/intel">
-  <link rel="icon" type="image/png" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png"><link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
+  <link rel="preload" as="font" href="fonts/montserrat.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/cormorant-normal.woff2" type="font/woff2" crossorigin>
+  <style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/montserrat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/cormorant-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 600;font-display:swap;src:url('fonts/cormorant-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="article" />
@@ -518,8 +519,8 @@
 
 
     :root {
-      --font-montserrat: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+      --font-montserrat: 'Montserrat', 'Montserrat Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-cormorant: 'Cormorant Garamond', 'Cormorant Garamond Fallback', Georgia, serif;
       --font-sans: var(--font-montserrat);
       --font-serif: var(--font-cormorant);
       font-family: var(--font-montserrat);
@@ -1702,21 +1703,21 @@
     <header class="section room-hero">
       <div class="container">
         <div class="room-hero__grid">
-          <div class="reveal">
+          <div class="reveal is-in">
             <p class="eyebrow">Strategic Research Desk · Yashveer Labs &amp; Rajpoot Industries · Est. 01 Feb 2028</p>
             <h1 class="display">Intel - Research &amp; Strategic Analysis by Yashveer</h1>
             <p class="lead">
-              Shipping without research is expensive guesswork. Before a single line of code is written at <strong style="color:#c8a96a;">Yashveer Labs</strong>, the terrain gets mapped ruthlessly. I am <strong style="color:#c8a96a;">Yashveer Singh Rajpoot</strong>- known across my work as <strong style="color:#c8a96a;">Yashveer</strong> or <strong style="color:#c8a96a;">Yash</strong>- and Intel is my strategic research desk. Building completely independently with complete founder sovereignty toward the February 1, 2028 official registration of Yashveer Labs and Rajpoot Industries, I prioritize signal over noise. Intel houses the market analysis, AI orchestration research, consumer psychology, and asymmetric leverage theses that shape every decision behind <strong style="color:#c8a96a;">Eroqiss</strong>, <strong style="color:#c8a96a;">Vyrform</strong>, and <strong style="color:#c8a96a;">Kovynblade</strong>.
+              Shipping without research is expensive guesswork. Before a single line of code is written at <strong style="color:#6b4c14;">Yashveer Labs</strong>, the terrain gets mapped ruthlessly. I am <strong style="color:#6b4c14;">Yashveer Singh Rajpoot</strong>- known across my work as <strong style="color:#6b4c14;">Yashveer</strong> or <strong style="color:#6b4c14;">Yash</strong>- and Intel is my strategic research desk. Building completely independently with complete founder sovereignty toward the February 1, 2028 official registration of Yashveer Labs and Rajpoot Industries, I prioritize signal over noise. Intel houses the market analysis, AI orchestration research, consumer psychology, and asymmetric leverage theses that shape every decision behind <strong style="color:#6b4c14;">Eroqiss</strong>, <strong style="color:#6b4c14;">Vyrform</strong>, and <strong style="color:#6b4c14;">Kovynblade</strong>.
             </p>
             <div class="hero-actions">
               <a class="btn btn--primary" href="#dossiers-section">Access Research Dossiers</a>
               <a class="btn btn--ghost" href="contact.html">Strategic Inquiries →</a>
             </div>
           </div>
-          <div class="reveal room-hero__media" style="--reveal-delay:140ms">
+          <div class="reveal room-hero__media is-in" style="--reveal-delay:140ms">
             <div class="frame frame--portrait" role="img" aria-label="Yashveer Singh Rajpoot (Yashveer), founder of Yashveer Labs, strategic research portrait.">
               <div class="frame__ph" style="background:#141210;display:flex;align-items:center;justify-content:center;overflow:hidden;">
-                <img src="img/yashveer-and-black-tailored-suit-marble-lobby-walk.jpg" alt="Yashveer Singh Rajpoot (Yashveer) analyzing market and AI intelligence for Yashveer Labs." style="width:100%;height:100%;object-fit:cover;filter:grayscale(0.12) contrast(1.08);" width="900" height="1100" decoding="async" loading="lazy">
+                <img src="img/yashveer-and-black-tailored-suit-marble-lobby-walk.jpg" alt="Yashveer Singh Rajpoot (Yashveer) analyzing market and AI intelligence for Yashveer Labs." style="width:100%;height:100%;object-fit:cover;filter:grayscale(0.12) contrast(1.08);" width="900" height="1100" decoding="async" loading="eager" fetchpriority="high">
               </div>
             </div>
           </div>
@@ -1822,7 +1823,7 @@
               Understanding attraction, status signals, and why presentation decides the outcome.
             </p>
             <p class="journal-article__excerpt">
-              Most engineers treat human behavior like an annoying bug instead of the entire operating system. Modeling for fashion and lifestyle brands - combined with studying dating dynamics firsthand - taught me that people decide how they feel about you, or your product, in the first two seconds. Posture, contrast, timing, and tension do ninety percent of the heavy lifting before a single logical argument lands. That insight shapes everything from how <strong style="color:#c8a96a;">Eroqiss</strong> frames conversations on Android to how <strong style="color:#c8a96a;">yashveersinghrajpoot.com</strong> holds attention. Whether people search for <strong style="color:#c8a96a;">Yashveer</strong>, <strong style="color:#c8a96a;">Yashveer Singh</strong>, or <strong style="color:#c8a96a;">Yash</strong>, they encounter a brand engineered around unmistakable presence.
+              Most engineers treat human behavior like an annoying bug instead of the entire operating system. Modeling for fashion and lifestyle brands - combined with studying human psychology and product perception firsthand - taught me that people decide how they feel about you, or your product, in the first two seconds. Posture, contrast, timing, and tension do ninety percent of the heavy lifting before a single logical argument lands. That insight shapes everything from how <strong style="color:#c8a96a;">Eroqiss</strong> frames conversations on Android to how <strong style="color:#c8a96a;">yashveersinghrajpoot.com</strong> holds attention. Whether people search for <strong style="color:#c8a96a;">Yashveer</strong>, <strong style="color:#c8a96a;">Yashveer Singh</strong>, or <strong style="color:#c8a96a;">Yash</strong>, they encounter a brand engineered around unmistakable presence.
             </p>
             <p class="journal-article__excerpt">
               In product design as in interpersonal dynamics, over-explaining signals insecurity. When an interface clutters its canvas with explanatory tooltips, it admits its visual hierarchy failed. By leaning into dark luxury minimalism, calibrated negative space, and confident typographic rhythm, our products establish high-status positioning immediately. Software that holds tension captivates users.
@@ -1887,7 +1888,7 @@
             </div>
             <h2 class="journal-article__title" id="dossier-05-title">05. Startups &amp; Asymmetric Leverage</h2>
             <p class="journal-article__subtitle" style="color:#c8a96a;font-size:1.15rem;margin-top:0.3rem;margin-bottom:1.5rem;font-style:italic;">
-              Building in the shadows before February 1, 2028 with total founder sovereignty.
+              Building independently ahead of February 1, 2028 with total founder sovereignty.
             </p>
             <p class="journal-article__excerpt">
               Conventional startup advice assumes you need outside investors or borrowed credentials to start. That advice is written for people who prefer safety over sovereignty. Because I am building with sovereign founder equity, <strong style="color:#c8a96a;">Yashveer Labs</strong> (<a href="https://yashveerlabs.com" target="_blank" rel="noopener" style="color:#c8a96a;">yashveerlabs.com</a>) and <strong style="color:#c8a96a;">Rajpoot Industries</strong> (<a href="https://rajpootindustries.com" target="_blank" rel="noopener" style="color:#c8a96a;">rajpootindustries.com</a>) officially register on <strong style="color:#c8a96a;">February 1, 2028</strong>. Intel tracks how lean, founder-owned studios compound asymmetric advantages early: zero dilution, zero board interference, real shipped products on the Google Play Store and Roblox, and a personal brand already established around <strong style="color:#c8a96a;">Yashveer Singh Rajpoot</strong> before formal incorporation day arrives.
@@ -2479,18 +2480,28 @@
     startLoop();
   }
 
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(start);
-    setTimeout(start, 300);
+  var bootStorm = function() {
+    if (started) return;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    else start();
+  };
+  if (typeof IntersectionObserver !== "undefined") {
+    var sbStormObs = new IntersectionObserver(function(entries){
+      if (entries[0] && entries[0].isIntersecting) {
+        sbStormObs.disconnect();
+        bootStorm();
+      }
+    }, { rootMargin: "450px" });
+    sbStormObs.observe(host);
   } else {
-    start();
+    setTimeout(bootStorm, 1200);
   }
 
   var resizeRaf = 0;
   var lastW = 0, lastH = 0;
 
   function onResize() {
-    if (resizeRaf) return;
+    if (!started || resizeRaf) return;
     resizeRaf = requestAnimationFrame(function () {
       resizeRaf = 0;
       var curW = host.clientWidth;

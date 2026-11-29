@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://yashveersinghrajpoot.com/yashveer-labs">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" / media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" /></noscript>
 
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="website">
@@ -424,8 +424,8 @@
   }
 
 :root {
-      --font-montserrat: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+      --font-montserrat: 'Montserrat', 'Montserrat Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-cormorant: 'Cormorant Garamond', 'Cormorant Garamond Fallback', Georgia, serif;
       --font-sans: var(--font-montserrat);
       --font-serif: var(--font-cormorant);
       font-family: var(--font-montserrat);
@@ -1649,8 +1649,8 @@
   .reveal { opacity: 1 !important; transform: none !important; }
 </style>
   </noscript>
-  <link rel="icon" type="image/png" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
+  <link rel="icon" type="image/png" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
 </head>
 <body class="theme-dark page-yashveer-labs">
   <!-- Atmospheric Elements -->
@@ -2374,7 +2374,7 @@
       <section class="journal-article__section">
         <span class="section-tag">SECTION 06 · HORIZON &amp; SYNERGY</span>
         <h2 class="journal-article__title">The Road to February 1, 2028 - &amp; Rajpoot Industries</h2>
-        <p class="journal-article__subhead">Building in the shadows before formal incorporation with total founder sovereignty.</p>
+        <p class="journal-article__subhead">Building independently ahead of formal incorporation with total founder sovereignty.</p>
         
         <div class="journal-article__body">
           <p>Because I am committed to preserving 100% sovereign founder equity, Yashveer Labs (<a href="https://yashveerlabs.com" target="_blank" rel="noopener">yashveerlabs.com</a>) and my long-horizon hardware and industrial holding venture <strong>Rajpoot Industries</strong> (<a href="https://rajpootindustries.com" target="_blank" rel="noopener">rajpootindustries.com</a>) share <strong>February 1, 2028</strong> as their official registration date. Yashveer Labs is the software and AI engine operating right now - shipping consumer apps, sharpening engineering depth, and building durable recurring capital. As Yashveer Labs scales, it lays the foundation for Rajpoot Industries to expand into robotics, embedded electronics, and physical engineering over the decades ahead. Tomorrow isn't something we are waiting for; tomorrow is already in production.</p>
@@ -2865,18 +2865,28 @@
     startLoop();
   }
 
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(start);
-    setTimeout(start, 300);
+  var bootStorm = function() {
+    if (started) return;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    else start();
+  };
+  if (typeof IntersectionObserver !== "undefined") {
+    var sbStormObs = new IntersectionObserver(function(entries){
+      if (entries[0] && entries[0].isIntersecting) {
+        sbStormObs.disconnect();
+        bootStorm();
+      }
+    }, { rootMargin: "450px" });
+    sbStormObs.observe(host);
   } else {
-    start();
+    setTimeout(bootStorm, 1200);
   }
 
   var resizeRaf = 0;
   var lastW = 0, lastH = 0;
 
   function onResize() {
-    if (resizeRaf) return;
+    if (!started || resizeRaf) return;
     resizeRaf = requestAnimationFrame(function () {
       resizeRaf = 0;
       var curW = host.clientWidth;

@@ -9,8 +9,8 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Yashveer Singh Rajpoot" />
   <link rel="canonical" href="https://yashveersinghrajpoot.com/forge">
-  <link rel="icon" type="image/png" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png"><!-- Open Graph -->
+  <link rel="icon" type="image/png" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png"><!-- Open Graph -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Yashveer Singh Rajpoot" />
   <meta property="og:title" content="The Forge - How Yashveer Builds: Engineering &amp; Design Standards" />
@@ -27,9 +27,9 @@
   <meta name="twitter:image" content="https://yashveersinghrajpoot.com/img/social-preview.png" />
 
   <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="preload" as="font" href="fonts/montserrat.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/cormorant-normal.woff2" type="font/woff2" crossorigin>
+  <style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/montserrat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/cormorant-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 600;font-display:swap;src:url('fonts/cormorant-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <style>
 
@@ -432,8 +432,8 @@
 
 
     :root {
-      --font-montserrat: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+      --font-montserrat: 'Montserrat', 'Montserrat Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-cormorant: 'Cormorant Garamond', 'Cormorant Garamond Fallback', Georgia, serif;
       --font-sans: var(--font-montserrat);
       --font-serif: var(--font-cormorant);
       font-family: var(--font-montserrat);
@@ -1589,7 +1589,7 @@
     <header class="section room-hero">
       <div class="container">
         <div class="room-hero__grid">
-          <div class="reveal">
+          <div class="reveal is-in">
             <p class="eyebrow">Production Systems · Yashveer Labs &amp; Rajpoot Industries · Est. 01 Feb 2028</p>
             <h1 class="display">
               The Forge - How Yashveer Builds
@@ -1602,10 +1602,10 @@
               <a href="contact.html" class="btn btn--ghost">Connect &rarr;</a>
             </div>
           </div>
-          <div class="reveal room-hero__media" style="--reveal-delay:140ms">
+          <div class="reveal room-hero__media is-in" style="--reveal-delay:140ms">
             <div class="frame frame--portrait" role="img" aria-label="Yashveer Singh Rajpoot (Yashveer) ambient desk workspace clip.">
               <div class="frame__ph" style="background:#141210;display:flex;align-items:center;justify-content:center;overflow:hidden;">
-                <video autoplay loop muted playsinline style="width:100%;height:100%;object-fit:cover;" src="img/yashveer-and-bedroom-desk-ambient-video-clip.mp4"></video>
+                <video autoplay loop muted playsinline preload="none" aria-label="Ambient developer desk studio clip by Yashveer Singh Rajpoot" style="width:100%;height:100%;object-fit:cover;" src="img/yashveer-and-bedroom-desk-ambient-video-clip.mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English" default></video>
               </div>
             </div>
           </div>
@@ -1775,13 +1775,13 @@
           <!-- SECTION 4: BEHIND THE SCENES -->
           <h2 class="journal-article__title" style="margin-top:2.6em;" id="behind-the-scenes">04. Behind the Scenes (/forge/behind-the-scenes)</h2>
           <p class="journal-article__subtitle" style="color:#c8a96a;font-size:1.15rem;margin-top:0.3rem;margin-bottom:1.5rem;font-style:italic;">
-            What happens in the shadows before February 1, 2028.
+            Private preparation before February 1, 2028.
           </p>
           <p class="journal-article__excerpt">
             With complete founder sovereignty, <strong>Yashveer Labs</strong> (<a href="https://yashveerlabs.com" target="_blank" rel="noopener">yashveerlabs.com</a>) and <strong>Rajpoot Industries</strong> (<a href="https://rajpootindustries.com" target="_blank" rel="noopener">rajpootindustries.com</a>) officially register on <strong>February 1, 2028</strong>. People sometimes mistake quiet preparation for inactivity. Behind the scenes, the exact opposite is happening: prototypes are tested, broken, rewritten, and hardened long before they ever carry a public press release. From debugging edge cases on Android builds for Eroqiss and Vyrform to tuning WebGL physics studies on yashveersinghrajpoot.com, the work happens in private so the launch looks inevitable in public.
           </p>
           <p class="journal-article__excerpt">
-            Operating in the shadows provides a profound strategic moat. Without the pressure of external venture capital milestones or premature public hype cycles, every system can be tested under extreme edge-case conditions. By the time our legal registration arrives on 01 February 2028, Yashveer Labs will not be an unproven startup seeking traction - it will be an operating engine with live software, established brand equity, and thousands of real users already inside its products.
+            Quiet execution provides a profound strategic moat. Without the pressure of external venture capital milestones or premature public hype cycles, every system can be tested under extreme edge-case conditions. By the time our legal registration arrives on 01 February 2028, Yashveer Labs will not be an unproven startup seeking traction - it will be an operating engine with live software, established brand equity, and thousands of real users already inside its products.
           </p>
 
           <!-- Visual Showcase Grid 4 -->
@@ -1795,7 +1795,7 @@
             <figure class="journal-article__figure">
               <img src="yashveer-singh-rajpoot-2028-buildup-behind-scenes.webp" alt="Yashveer - Archival visual pairing YSR monogram with the 01 February 2028 registration milestone." loading="lazy" / width="800" height="520" decoding="async">
               <figcaption>
-                <strong>The 2028 Horizon · Shadow Buildup:</strong> Archival seal linking the YSR monogram crest to the independent February 1, 2028 dual-venture registration.
+                <strong>The 2028 Horizon · Founding Buildup:</strong> Archival seal linking the YSR monogram crest to the independent February 1, 2028 dual-venture registration.
               </figcaption>
             </figure>
           </div>
@@ -1811,7 +1811,7 @@
             </article>
             <article class="principle-card reveal" style="--reveal-delay:120ms">
               <span class="principle-card__tag">Moat 02 · Edge Validation</span>
-              <h3 class="principle-card__title">Live Testing in the Shadows</h3>
+              <h3 class="principle-card__title">Edge Validation Before Launch</h3>
               <p class="principle-card__desc">
                 Continuous stress testing across real Android hardware and multiplayer network topologies prior to commercial market exposure.
               </p>
@@ -2127,8 +2127,8 @@
         String(Math.max(w / (m ? 853 : 1672), h / (m ? 1844 : 941)))
       );
     }
-    u();
-    window.addEventListener("resize", u);
+    requestAnimationFrame(u);
+    window.addEventListener("resize", u, { passive: true });
   })();
 
   // 2. IntersectionObserver for Reveal scroll animations
@@ -2447,18 +2447,28 @@
     startLoop();
   }
 
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(start);
-    setTimeout(start, 300);
+  var bootStorm = function() {
+    if (started) return;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    else start();
+  };
+  if (typeof IntersectionObserver !== "undefined") {
+    var sbStormObs = new IntersectionObserver(function(entries){
+      if (entries[0] && entries[0].isIntersecting) {
+        sbStormObs.disconnect();
+        bootStorm();
+      }
+    }, { rootMargin: "450px" });
+    sbStormObs.observe(host);
   } else {
-    start();
+    setTimeout(bootStorm, 1200);
   }
 
   var resizeRaf = 0;
   var lastW = 0, lastH = 0;
 
   function onResize() {
-    if (resizeRaf) return;
+    if (!started || resizeRaf) return;
     resizeRaf = requestAnimationFrame(function () {
       resizeRaf = 0;
       var curW = host.clientWidth;

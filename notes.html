@@ -4,17 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Notes by Yashveer Singh Rajpoot - Software, Leverage, Aesthetics &amp; Dynamics</title>
-  <meta name="description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and dating dynamics under Yashveer Labs." />
+  <meta name="description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and modern lifestyle under Yashveer Labs." />
   <meta name="theme-color" content="#f5f0e6" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Yashveer Singh Rajpoot" />
   <link rel="canonical" href="https://yashveersinghrajpoot.com/notes">
-  <link rel="icon" type="image/png" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png"><!-- Open Graph -->
+  <link rel="icon" type="image/png" href="img/favicon-192.png">
+  <link rel="apple-touch-icon" href="img/favicon-192.png"><!-- Open Graph -->
   <meta property="og:type" content="blog" />
   <meta property="og:site_name" content="Yashveer Singh Rajpoot" />
   <meta property="og:title" content="Notes by Yashveer Singh Rajpoot - Software, Leverage, Aesthetics &amp; Dynamics" />
-  <meta property="og:description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and dating dynamics under Yashveer Labs." />
+  <meta property="og:description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and modern lifestyle under Yashveer Labs." />
   <meta property="og:url" content="https://yashveersinghrajpoot.com/notes" />
   <meta property="og:image" content="https://yashveersinghrajpoot.com/img/social-preview.png" />
 
@@ -23,13 +23,13 @@
   <meta name="twitter:site" content="@its_yvsr" />
   <meta name="twitter:creator" content="@its_yvsr" />
   <meta name="twitter:title" content="Notes by Yashveer Singh Rajpoot - Software, Leverage, Aesthetics &amp; Dynamics" />
-  <meta name="twitter:description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and dating dynamics under Yashveer Labs." />
+  <meta name="twitter:description" content="Public thinking archive by Yashveer Singh Rajpoot (Yashveer / Yash). Sharp dispatches on software engineering, AI architecture, fitness, fashion modeling, and modern lifestyle under Yashveer Labs." />
   <meta name="twitter:image" content="https://yashveersinghrajpoot.com/img/social-preview.png" />
 
   <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="preload" as="font" href="fonts/montserrat.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/cormorant-normal.woff2" type="font/woff2" crossorigin>
+  <style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/montserrat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url('fonts/cormorant-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 600;font-display:swap;src:url('fonts/cormorant-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <style>
 
@@ -433,8 +433,8 @@
   }
 
 :root {
-      --font-montserrat: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+      --font-montserrat: 'Montserrat', 'Montserrat Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-cormorant: 'Cormorant Garamond', 'Cormorant Garamond Fallback', Georgia, serif;
       --font-sans: var(--font-montserrat);
       --font-serif: var(--font-cormorant);
       font-family: var(--font-montserrat);
@@ -1174,10 +1174,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why does Yashveer write about both software engineering and fashion, fitness, or dating dynamics?",
+          "name": "Why does Yashveer write about software engineering alongside fashion modeling and fitness?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because high-level execution isn't compartmentalized. Yashveer Singh Rajpoot combines technical depth in software and AI with real-world discipline in physical training, fashion brand modeling, and interpersonal dynamics."
+            "text": "Because high-level execution isn't compartmentalized. Yashveer Singh Rajpoot operates at the intersection of deep tech and modern lifestyle, combining scalable AI and software systems with discipline in physical training, fashion brand modeling, and personal style."
           }
         }
       ]
@@ -1702,7 +1702,7 @@
     <header class="section room-hero">
       <div class="container">
         <div class="room-hero__grid">
-          <div class="reveal">
+          <div class="reveal is-in">
             <p class="eyebrow">Public Thinking Archive · Yashveer Labs &amp; Rajpoot Industries</p>
             <h1 class="display">
               Notes by Yashveer Singh Rajpoot
@@ -1715,7 +1715,7 @@
               <a href="contact.html" class="btn btn--ghost">Connect &rarr;</a>
             </div>
           </div>
-          <div class="reveal room-hero__media" style="--reveal-delay:140ms">
+          <div class="reveal room-hero__media is-in" style="--reveal-delay:140ms">
             <div class="frame frame--portrait" role="img" aria-label="Yashveer Singh Rajpoot (Yashveer) writing notes in dark editorial lighting.">
               <div class="frame__ph" style="background:#141210;display:flex;align-items:center;justify-content:center;overflow:hidden;">
                 <img src="img/images-after-edits/Yashveer-Singh-Rajpoot-(Yashveer)-writing-notes-in-dark-editorial-lighting.jpg" alt="Yashveer Singh Rajpoot (Yashveer) writing notes in dark editorial lighting." style="width:100%;height:100%;object-fit:cover;filter:grayscale(0.15) contrast(1.08);" width="900" height="1100" decoding="async" loading="eager" fetchpriority="high">
@@ -1730,11 +1730,11 @@
     <section class="section section--tight" id="dispatches" aria-labelledby="dispatches-h">
       <div class="container container--narrow">
         <div class="reveal">
-          <h3 class="journal-article__breadcrumb" style="font-size:0.95rem; font-weight:600; text-transform:uppercase; letter-spacing:0.1em; color:#111111;"><a href="index.html" style="color:#111111; text-decoration:none;">Home</a> / <span>Notes</span></h3>
-          <h3 class="journal-article__cat" style="color:#111111; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; display:inline-block;">Public Archive</h3>
+          <p class="journal-article__breadcrumb" style="font-size:0.95rem; font-weight:600; text-transform:uppercase; letter-spacing:0.1em; color:#111111; margin:0 0 0.6rem 0;"><a href="index.html" style="color:#111111; text-decoration:none;">Home</a> / <span>Notes</span></p>
+          <p class="journal-article__cat" style="color:#111111; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; display:inline-block; margin:0;">Public Archive</p>
           <h2 class="journal-article__title" id="dispatches-h" style="margin-top:1.4em;">The Public Intellectual Record</h2>
           <p class="journal-article__excerpt">
-            Most public writing on the internet is sanitized to keep everyone comfortable. You will not find any of that here. I am <strong>Yashveer Singh Rajpoot</strong>- known across my work as <strong>Yashveer</strong>, <strong>Yashveer Singh</strong>, or simply <strong>Yash</strong>- and this is my public thinking archive. Notes is where I put the actual mental models behind those moves on record: unfiltered observations on engineering, product design, physical discipline, style, and dating dynamics written the way I actually think.
+            Most public writing on the internet is sanitized to keep everyone comfortable. You will not find any of that here. I am <strong>Yashveer Singh Rajpoot</strong>- known across my work as <strong>Yashveer</strong>, <strong>Yashveer Singh</strong>, or simply <strong>Yash</strong>- and this is my public thinking archive. Notes is where I put the actual mental models behind those moves on record: unfiltered observations on scalable engineering, product design, physical discipline, and modern lifestyle written with clarity and precision.
           </p>
         </div>
 
@@ -1989,7 +1989,7 @@
               <span class="principle-card__tag">08 · LIFE · /notes/life</span>
               <h3 class="principle-card__title"><a href="notes/life.html">Life</a></h3>
               <p class="principle-card__desc">
-                Dating dynamics, charismatic presence, posture, sartorial command, and navigating human tension.
+                Modern lifestyle, charismatic presence, posture, sartorial command, and personal discipline.
               </p>
               <div style="margin-top:1.2rem;">
                 <a href="notes/life.html" class="btn btn--ghost" style="padding:8px 16px;font-size:0.75rem;">Explore Life &rarr;</a>
@@ -2115,10 +2115,10 @@
 
             <!-- FAQ Item 3 -->
             <details class="faq-item">
-              <summary class="faq-question">Why does Yashveer write about both software engineering and fashion, fitness, or dating dynamics?</summary>
+              <summary class="faq-question">Why does Yashveer write about software engineering alongside fashion modeling and fitness?</summary>
               <div class="faq-answer">
                 <p>
-                  Because high-level execution isn't compartmentalized. Yashveer Singh Rajpoot combines technical depth in software and AI with real-world discipline in physical training, fashion brand modeling, and interpersonal dynamics. A founder who understands aesthetic command, physical posture, and human psychology builds products that resonate far deeper than software built solely by pure engineers who ignore presentation and charisma.
+                  Because high-level execution isn't compartmentalized. Yashveer Singh Rajpoot operates at the intersection of deep tech and modern lifestyle, combining scalable AI and software systems with discipline in physical training, fashion brand modeling, and personal style. A founder who understands aesthetic command and visual craft builds products that resonate far deeper than software built without attention to presence.
                 </p>
               </div>
             </details>
@@ -2223,8 +2223,8 @@
         String(Math.max(w / (m ? 853 : 1672), h / (m ? 1844 : 941)))
       );
     }
-    u();
-    window.addEventListener("resize", u);
+    requestAnimationFrame(u);
+    window.addEventListener("resize", u, { passive: true });
   })();
 
   // 2. IntersectionObserver for Reveal scroll animations
@@ -2543,18 +2543,28 @@
     startLoop();
   }
 
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(start);
-    setTimeout(start, 300);
+  var bootStorm = function() {
+    if (started) return;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(start);
+    else start();
+  };
+  if (typeof IntersectionObserver !== "undefined") {
+    var sbStormObs = new IntersectionObserver(function(entries){
+      if (entries[0] && entries[0].isIntersecting) {
+        sbStormObs.disconnect();
+        bootStorm();
+      }
+    }, { rootMargin: "450px" });
+    sbStormObs.observe(host);
   } else {
-    start();
+    setTimeout(bootStorm, 1200);
   }
 
   var resizeRaf = 0;
   var lastW = 0, lastH = 0;
 
   function onResize() {
-    if (resizeRaf) return;
+    if (!started || resizeRaf) return;
     resizeRaf = requestAnimationFrame(function () {
       resizeRaf = 0;
       var curW = host.clientWidth;

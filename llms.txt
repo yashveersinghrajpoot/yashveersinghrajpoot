@@ -1,0 +1,62 @@
+# Yashveer Singh Rajpoot — Official Website & Entity Index
+
+> Canonical personal website of Yashveer Singh Rajpoot (also known as Yashveer, Yashveer Singh, and Yash): Software & AI Systems Engineer, Editorial & Fashion Model, and Founder of Yashveer Labs and Rajpoot Industries (scheduled for official corporate registration on February 1, 2028).
+
+- Canonical Domain: https://yashveersinghrajpoot.com/
+- AI Discovery Catalog: https://yashveersinghrajpoot.com/ai-catalog.json
+- XML Sitemap: https://yashveersinghrajpoot.com/sitemap.xml
+- Direct Email: mailto:contact.yvsr@gmail.com
+- Direct WhatsApp: https://wa.me/918700535147
+
+## Identity & Biography
+
+- [Home](https://yashveersinghrajpoot.com/): Interactive showcase, 3D WebGL creative studies, venture archives, engineering credentials, and editorial sketchbook.
+- [Official Profile](https://yashveersinghrajpoot.com/yashveer-singh-rajpoot): Canonical identity overview for Yashveer Singh Rajpoot.
+- [About](https://yashveersinghrajpoot.com/about): Dual practice across software/AI engineering and fashion/lifestyle modeling.
+- [Biography](https://yashveersinghrajpoot.com/biography): Full background covering software development, consumer products, and 2028 ventures.
+- [Journey](https://yashveersinghrajpoot.com/journey): Sovereign trajectory from independent builder to dual-venture founder.
+- [Timeline](https://yashveersinghrajpoot.com/timeline): Chronological provenance across codebases, app launches, and brand work.
+- [Legacy](https://yashveersinghrajpoot.com/legacy): Long-term architectural philosophy and multi-decade thesis.
+
+## Ventures & Companies (Official Registration: February 1, 2028)
+
+- [Yashveer Labs](https://yashveersinghrajpoot.com/yashveer-labs): Software, AI engineering, full-stack architecture, and digital product studio ([yashveerlabs.com](https://yashveerlabs.com)).
+- [Rajpoot Industries](https://yashveersinghrajpoot.com/rajpoot-industries): Parent holding company expanding from software capital into physical hardware and industrial systems ([rajpootindustries.com](https://rajpootindustries.com)).
+- [Ventures Overview](https://yashveersinghrajpoot.com/ventures): Unified mandate across digital labs and future physical systems.
+- [Future Horizon](https://yashveersinghrajpoot.com/future): 2028 corporate incorporation roadmap and industrial strategy.
+
+## Flagship Products & Technical Portfolio
+
+- [The Arsenal](https://yashveersinghrajpoot.com/arsenal): Overview of software systems, applied AI pipelines, and consumer builds (Eroqiss, Vyrform, Kovynblade).
+- [Projects](https://yashveersinghrajpoot.com/projects): Flagship consumer software including **Eroqiss** (Google Play Store dating app), **Vyrform** (Google Play Store fitness tracker), and **Kovynblade** (Roblox combat game).
+- [Case Studies](https://yashveersinghrajpoot.com/case-studies): Technical architecture breakdowns, latency targets, and design systems.
+- [Products](https://yashveersinghrajpoot.com/products): Consumer mobile applications and interactive platforms.
+- [Services](https://yashveersinghrajpoot.com/services): Full-stack engineering, AI workflows, and creative direction engagements.
+- [Selected Work](https://yashveersinghrajpoot.com/work): Client deployments and production systems.
+- [The Forge](https://yashveersinghrajpoot.com/forge): Engineering standards, development environment, and execution philosophy.
+
+## Editorial, Field Notes & Creative Direction
+
+- [Notes](https://yashveersinghrajpoot.com/notes): Essays on software leverage, visual aesthetics, and modern dynamics.
+- [Intel](https://yashveersinghrajpoot.com/intel): Strategic research and technical analysis.
+- [Journal](https://yashveersinghrajpoot.com/journal): Dispatches on building in software, hardware, and fashion.
+- [Behind the Scenes](https://yashveersinghrajpoot.com/behind-the-scenes): Editorial modeling work, studio frames, and personal direction.
+
+## Interactive Actions, Booking & Agentic Endpoints (WebMCP Enabled)
+
+- [Contact](https://yashveersinghrajpoot.com/contact): Direct encrypted brief submission form (`submit_direct_brief`) plus verified social/contact directory.
+- [Collaborate](https://yashveersinghrajpoot.com/collaborate): Software, AI, creative, or fashion collaboration briefs (`submit_direct_brief`).
+- [Hire](https://yashveersinghrajpoot.com/hire): Technical engineering or modeling booking requests (`submit_direct_brief`).
+- [Inquiries](https://yashveersinghrajpoot.com/inquiries): Direct strategic & press inquiries (`submit_direct_brief`).
+- [Work With Me](https://yashveersinghrajpoot.com/work-with-me): Direct engagement intake (`submit_direct_brief`).
+- [Newsletter Dispatches](https://yashveersinghrajpoot.com/newsletter): Engineering & venture dispatch signup (`subscribe_dispatches`).
+
+## Verified Social Channels
+
+- GitHub: https://github.com/yashveersinghrajpoot
+- X (Twitter): https://x.com/its_yvsr
+- Instagram: https://www.instagram.com/its.yashveersinghrajpoot/
+- LinkedIn: https://www.linkedin.com/in/yashveer-singh-rajpoot/
+- YouTube: https://www.youtube.com/@its.yashveersinghrajpoot
+- Yashveer Labs GitHub: https://github.com/yashveerlabs
+- Rajpoot Industries GitHub: https://github.com/rajpoot-industries

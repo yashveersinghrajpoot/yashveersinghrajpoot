@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>04 / Nocturne Koi - Interactive Card Stack & Simulation</title>
-  <link rel="icon" type="image/png" href="../img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png">
-  <link rel="apple-touch-icon" href="../img/yashveer-and-tailored-suit-floral-lapel-pin-studio-portrait.png"><link rel="canonical" href="https://yashveersinghrajpoot.com/studies/16_koi_studies">
+  <link rel="icon" type="image/png" href="../img/favicon-192.png">
+  <link rel="apple-touch-icon" href="../img/favicon-192.png"><link rel="canonical" href="https://yashveersinghrajpoot.com/studies/16_koi_studies">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yashveersinghrajpoot.com/studies/16_koi_studies">
   <meta property="og:title" content="04 / Nocturne Koi - Interactive Card Stack &amp; Simulation - Yashveer Singh Rajpoot">
@@ -19,7 +19,7 @@
   <meta name="twitter:image" content="https://yashveersinghrajpoot.com/img/social-preview.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"></noscript>
   <style>
 
   /* --- Mobile Responsive Fixes (Step 7: 320px Overflow & Touch Targets) --- */
@@ -1347,7 +1347,7 @@
 
         try {
           const { createShader } = await import(
-            "https://cdn.jsdelivr.net/npm/shaders@3.0.445/dist/js/bundle.js"
+            "../js/shaders-bundle.js"
           );
 
           shader = await createShader(canvas, {
