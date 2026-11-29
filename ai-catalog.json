@@ -1,129 +1,180 @@
 {
-  "schema_version": "1.0",
-  "catalog_type": "agentic-resource-directory",
-  "canonical_url": "https://yashveersinghrajpoot.com/",
-  "llms_txt": "https://yashveersinghrajpoot.com/llms.txt",
-  "sitemap_url": "https://yashveersinghrajpoot.com/sitemap.xml",
-  "entity": {
-    "type": "Person",
-    "name": "Yashveer Singh Rajpoot",
-    "alternate_names": ["Yashveer", "Yashveer Singh", "Yash"],
-    "roles": [
-      "Founder & Chief Architect, Yashveer Labs",
-      "Founder, Rajpoot Industries",
-      "Software & AI Systems Engineer",
-      "Fashion & Lifestyle Brand Model"
-    ],
-    "contact": {
-      "email": "contact.yvsr@gmail.com",
-      "whatsapp": "+91 8700535147",
-      "whatsapp_url": "https://wa.me/918700535147",
-      "contact_page": "https://yashveersinghrajpoot.com/contact"
-    },
-    "profiles": [
-      "https://github.com/yashveersinghrajpoot",
-      "https://www.linkedin.com/in/yashveer-singh-rajpoot/",
-      "https://x.com/its_yvsr",
-      "https://www.instagram.com/its.yashveersinghrajpoot/",
-      "https://www.youtube.com/@its.yashveersinghrajpoot"
-    ]
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Yashveer Singh Rajpoot",
+    "identifier": "did:web:www.yashveersinghrajpoot.com"
   },
-  "organizations": [
+  "entries": [
     {
-      "name": "Yashveer Labs",
-      "domain": "https://yashveerlabs.com",
-      "profile_page": "https://yashveersinghrajpoot.com/yashveer-labs",
-      "registration_date": "2028-02-01",
-      "focus": "Full-stack software engineering, applied AI workflows, and consumer digital products",
-      "profiles": [
-        "https://github.com/yashveerlabs",
-        "https://www.linkedin.com/in/yashveerlabs/",
-        "https://x.com/yashveerlabs",
-        "https://www.instagram.com/yashveerlabs/",
-        "https://www.youtube.com/@yashveerlabs"
+      "identifier": "urn:air:yashveersinghrajpoot.com:docs:llms-context",
+      "displayName": "Yashveer Singh Rajpoot - LLMs Site & Entity Context",
+      "type": "text/markdown",
+      "url": "https://www.yashveersinghrajpoot.com/llms.txt",
+      "representativeQueries": [
+        "Who is Yashveer Singh Rajpoot and what ventures did he found?",
+        "Overview of Yashveer Labs, Rajpoot Industries, Eroqiss, Vyrform, and Kovynblade",
+        "Official pages and social profiles of Yashveer Singh Rajpoot"
       ]
     },
     {
-      "name": "Rajpoot Industries",
-      "domain": "https://rajpootindustries.com",
-      "profile_page": "https://yashveersinghrajpoot.com/rajpoot-industries",
-      "registration_date": "2028-02-01",
-      "focus": "Parent industrial holding company transitioning software capital into precision hardware, robotics, and long-horizon scale",
-      "profiles": [
-        "https://github.com/rajpoot-industries",
-        "https://x.com/therajpootind",
-        "https://www.instagram.com/rajpoot.industries/",
-        "https://www.youtube.com/@therajpootindustries"
-      ]
-    }
-  ],
-  "products": [
-    {
-      "name": "Eroqiss",
-      "category": "Consumer Mobile Application",
-      "platform": "Google Play Store",
-      "summary": "Modern dating mobile application built under Yashveer Labs.",
-      "url": "https://yashveersinghrajpoot.com/projects"
-    },
-    {
-      "name": "Vyrform",
-      "category": "Health & Fitness Application",
-      "platform": "Google Play Store",
-      "summary": "High-precision strength and fitness tracking app on Google Play Store.",
-      "url": "https://yashveersinghrajpoot.com/projects"
-    },
-    {
-      "name": "Kovynblade",
-      "category": "Interactive Game",
-      "platform": "Roblox",
-      "summary": "Frame-tight combat and blade showcase game engineered on Roblox.",
-      "url": "https://yashveersinghrajpoot.com/case-studies"
-    }
-  ],
-  "routes": [
-    { "path": "/", "title": "Home", "intent": "Overview, 3D hero studies, ventures, credentials, and sketchbook" },
-    { "path": "/about", "title": "About Yashveer", "intent": "Background across software engineering, AI systems, and fashion modeling" },
-    { "path": "/arsenal", "title": "The Arsenal", "intent": "Technical capabilities, systems architecture, and consumer builds" },
-    { "path": "/projects", "title": "Projects", "intent": "Flagship products: Eroqiss, Vyrform, Kovynblade" },
-    { "path": "/case-studies", "title": "Case Studies", "intent": "Technical architecture benchmarks and build breakdowns" },
-    { "path": "/services", "title": "Services", "intent": "Custom software engineering, applied AI, and digital product partnerships" },
-    { "path": "/yashveer-labs", "title": "Yashveer Labs", "intent": "Software and AI engineering venture details" },
-    { "path": "/rajpoot-industries", "title": "Rajpoot Industries", "intent": "Industrial holding company and 2028 thesis" },
-    { "path": "/notes", "title": "Notes", "intent": "Long-form essays and reflections" },
-    { "path": "/contact", "title": "Contact", "intent": "Direct brief submission, email, WhatsApp, and FAQ" },
-    { "path": "/collaborate", "title": "Collaborate", "intent": "Project collaboration and casting intake" },
-    { "path": "/hire", "title": "Hire", "intent": "Software, AI, or modeling engagement intake" },
-    { "path": "/newsletter", "title": "Dispatches", "intent": "Newsletter signup for Yashveer Labs & Rajpoot Industries updates" }
-  ],
-  "webmcp_tools": [
-    {
-      "name": "submit_direct_brief",
-      "description": "Submit a direct project, software/AI engineering, fashion modeling casting, or 2028 partnership inquiry brief to Yashveer Singh Rajpoot (contact.yvsr@gmail.com).",
-      "available_on": ["/contact", "/collaborate", "/hire", "/inquiries", "/work-with-me"],
-      "parameters": {
-        "name": { "type": "string", "required": true, "description": "Sender full name" },
-        "email": { "type": "string", "format": "email", "required": true, "description": "Sender reply email address" },
-        "track": {
-          "type": "string",
-          "enum": [
-            "Software & AI Engineering (Yashveer Labs)",
-            "Fashion & Editorial Modeling Booking",
-            "Strategic Partnership / 2028 Venture",
-            "General Direct Transmission"
-          ],
-          "description": "Inquiry category track"
+      "identifier": "urn:air:yashveersinghrajpoot.com:profile:founder-directory",
+      "displayName": "Founder Identity, Ventures, and Products Profile",
+      "type": "application/json",
+      "data": {
+        "schema": "https://schema.org/Person",
+        "name": "Yashveer Singh Rajpoot",
+        "alternateNames": [
+          "Yashveer",
+          "Yashveer Singh",
+          "Yash"
+        ],
+        "roles": [
+          "Founder & Software/AI Engineer, Yashveer Labs",
+          "Founder, Rajpoot Industries",
+          "Fashion & Lifestyle Brand Model"
+        ],
+        "contact": {
+          "email": "contact.yvsr@gmail.com",
+          "whatsapp": "+91 8700535147",
+          "whatsappUrl": "https://wa.me/918700535147"
         },
-        "timeline_budget": { "type": "string", "required": false, "description": "Target timeline or budget parameters" },
-        "message": { "type": "string", "required": true, "description": "Detailed brief, scope, or booking message" }
-      }
+        "organizations": [
+          {
+            "name": "Yashveer Labs",
+            "url": "https://yashveerlabs.com",
+            "officialRegistration": "2028-02-01",
+            "focus": "Software engineering, applied AI systems, and consumer mobile apps"
+          },
+          {
+            "name": "Rajpoot Industries",
+            "url": "https://rajpootindustries.com",
+            "officialRegistration": "2028-02-01",
+            "focus": "Industrial holding company spanning software capital into future physical engineering"
+          }
+        ],
+        "products": [
+          {
+            "name": "Eroqiss",
+            "platform": "Google Play Store",
+            "category": "Dating Mobile App"
+          },
+          {
+            "name": "Vyrform",
+            "platform": "Google Play Store",
+            "category": "Fitness Tracking App"
+          },
+          {
+            "name": "Kovynblade",
+            "platform": "Roblox",
+            "category": "Interactive Combat Game"
+          }
+        ]
+      },
+      "representativeQueries": [
+        "How can I contact Yashveer Singh Rajpoot directly?",
+        "What products have been built by Yashveer Labs?",
+        "When do Yashveer Labs and Rajpoot Industries officially register?"
+      ]
     },
     {
-      "name": "subscribe_dispatches",
-      "description": "Subscribe an email address to direct dispatches and release announcements across Yashveer Labs, Eroqiss, Vyrform, Kovynblade, and Rajpoot Industries.",
-      "available_on": ["/newsletter"],
-      "parameters": {
-        "email": { "type": "string", "format": "email", "required": true, "description": "Subscriber email address" }
-      }
+      "identifier": "urn:air:yashveersinghrajpoot.com:tools:submit-direct-brief",
+      "displayName": "WebMCP Tool: Submit Direct Brief or Casting Inquiry",
+      "type": "application/mcp-server+json",
+      "data": {
+        "protocol": "webmcp",
+        "toolname": "submit_direct_brief",
+        "pages": [
+          "/",
+          "/contact",
+          "/collaborate",
+          "/hire",
+          "/inquiries",
+          "/work-with-me"
+        ],
+        "description": "Submit a direct engineering, AI systems, fashion modeling booking, or 2028 partnership inquiry to Yashveer Singh Rajpoot (contact.yvsr@gmail.com).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Sender full name"
+            },
+            "email": {
+              "type": "string",
+              "format": "email",
+              "description": "Sender reply email address"
+            },
+            "track": {
+              "type": "string",
+              "enum": [
+                "Software & AI Engineering (Yashveer Labs)",
+                "Fashion & Editorial Modeling Booking",
+                "Strategic Partnership / 2028 Venture",
+                "General Direct Transmission"
+              ],
+              "description": "Inquiry category"
+            },
+            "timeline_budget": {
+              "type": "string",
+              "description": "Target timeline or budget"
+            },
+            "message": {
+              "type": "string",
+              "description": "Detailed brief or booking message"
+            }
+          },
+          "required": [
+            "name",
+            "email",
+            "message"
+          ]
+        }
+      },
+      "representativeQueries": [
+        "Send a software project inquiry to Yashveer Singh Rajpoot",
+        "Book Yashveer for a fashion brand campaign shoot",
+        "Submit a strategic partnership brief for Yashveer Labs"
+      ]
+    },
+    {
+      "identifier": "urn:air:yashveersinghrajpoot.com:tools:subscribe-dispatches",
+      "displayName": "WebMCP Tool: Subscribe to Yashveer Dispatches",
+      "type": "application/mcp-server+json",
+      "data": {
+        "protocol": "webmcp",
+        "toolname": "subscribe_dispatches",
+        "pages": [
+          "/newsletter"
+        ],
+        "description": "Subscribe an email address to announcements across Yashveer Labs, Eroqiss, Vyrform, Kovynblade, and Rajpoot Industries.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "email": {
+              "type": "string",
+              "format": "email",
+              "description": "Subscriber email address"
+            }
+          },
+          "required": [
+            "email"
+          ]
+        }
+      },
+      "representativeQueries": [
+        "Subscribe an email to Yashveer Labs newsletter dispatches",
+        "Get updates on February 1, 2028 registration milestones"
+      ]
+    },
+    {
+      "identifier": "urn:air:yashveersinghrajpoot.com:pages:contact-hub",
+      "displayName": "Direct Contact & Booking Portal",
+      "type": "text/html",
+      "url": "https://www.yashveersinghrajpoot.com/contact",
+      "representativeQueries": [
+        "Open Yashveer Singh Rajpoot contact page and booking FAQ",
+        "Find email and WhatsApp links for Yashveer"
+      ]
     }
   ]
 }

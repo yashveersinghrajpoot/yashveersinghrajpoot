@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /.well-known/
 Allow: /img/
 Allow: /docs/
 
@@ -11,4 +12,5 @@ User-agent: Googlebot-Image
 Allow: /
 Allow: /img/
 
-Sitemap: https://yashveersinghrajpoot.com/sitemap.xml
+Sitemap: https://www.yashveersinghrajpoot.com/sitemap.xml
+Agentmap: https://www.yashveersinghrajpoot.com/ai-catalog.json

@@ -927,6 +927,7 @@
   </noscript>
   <link rel="alternate" type="text/plain" title="LLMs Site Index" href="/llms.txt">
   <link rel="ai-catalog" type="application/json" href="/ai-catalog.json">
+  <link rel="ard" type="application/json" href="/.well-known/ard.json">
 </head>
 <body>
   <a class="skip-link" href="#site-header">Skip to navigation</a>
@@ -1557,9 +1558,10 @@
           });
         });
 
-        if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        var __ysrMC = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+        if (__ysrMC && typeof __ysrMC.registerTool === 'function') {
           try {
-            navigator.modelContext.registerTool({
+            __ysrMC.registerTool({
               name: 'subscribe_dispatches',
               description: 'Subscribe an email address to Yashveer Dispatches (Yashveer Labs, Eroqiss, Vyrform, Kovynblade, and Rajpoot Industries milestones).',
               inputSchema: {

@@ -1425,6 +1425,9 @@
   </noscript>
   <link rel="icon" type="image/png" href="img/favicon-192.png">
   <link rel="apple-touch-icon" href="img/favicon-192.png">
+  <link rel="alternate" type="text/plain" title="LLMs Site Index" href="/llms.txt">
+  <link rel="ai-catalog" type="application/json" href="/ai-catalog.json">
+  <link rel="ard" type="application/json" href="/.well-known/ard.json">
 </head>
 <body class="journal-page">
   <div class="ambient" aria-hidden="true"><div class="ambient__glow"></div></div>
@@ -2702,5 +2705,55 @@
   window.__time = function () { return tNow; };
 })();
   </script>
+<script>
+(function(){
+  var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+  if (!mc || typeof mc.registerTool !== 'function') return;
+  try {
+    mc.registerTool({
+      name: 'get_founder_profile',
+      description: 'Retrieve structured identity, venture details (Yashveer Labs, Rajpoot Industries), shipped products (Eroqiss, Vyrform, Kovynblade), and direct contact channels for Yashveer Singh Rajpoot.',
+      inputSchema: { type: 'object', properties: {} },
+      execute: async function() {
+        return {
+          content: [{
+            type: 'text',
+            text: JSON.stringify({
+              name: 'Yashveer Singh Rajpoot',
+              aliases: ['Yashveer', 'Yashveer Singh', 'Yash'],
+              ventures: [
+                { name: 'Yashveer Labs', url: 'https://yashveerlabs.com', officialRegistration: '2028-02-01' },
+                { name: 'Rajpoot Industries', url: 'https://rajpootindustries.com', officialRegistration: '2028-02-01' }
+              ],
+              products: ['Eroqiss', 'Vyrform', 'Kovynblade'],
+              contact: { email: 'contact.yvsr@gmail.com', whatsapp: '+91 8700535147', contactPage: 'https://www.yashveersinghrajpoot.com/contact' }
+            })
+          }]
+        };
+      }
+    });
+    mc.registerTool({
+      name: 'navigate_site_page',
+      description: 'Navigate to another official page on yashveersinghrajpoot.com.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          path: {
+            type: 'string',
+            enum: ['/', '/about', '/projects', '/arsenal', '/contact', '/yashveer-labs', '/rajpoot-industries', '/behind-the-scenes', '/newsletter'],
+            description: 'Target path on yashveersinghrajpoot.com'
+          }
+        },
+        required: ['path']
+      },
+      execute: async function(args) {
+        if (!args || !args.path) return { content: [{ type: 'text', text: 'Missing target path.' }] };
+        window.location.href = args.path;
+        return { content: [{ type: 'text', text: 'Navigating to ' + args.path }] };
+      }
+    });
+  } catch (err) {}
+})();
+</script>
 </body>
 </html>
